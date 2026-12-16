@@ -2,7 +2,7 @@
 
 **Word pinball for ModRetro Chromatic and Game Boy Color.** Flip the ball into letter bumpers to spell a word, then sink it in the red BANK cup to score it. Each hive has seven letters, and the gold center belongs in every word.
 
-**[Download the Game Boy Color ROM](HoneyTilt/build/HoneyTilt.gbc?raw=true)** · [Release notes](release-notes/v1.1.0.md)
+**[Play in your browser](https://the-color-pages.github.io/your-honey-tilt/)** · [Download the Game Boy Color ROM](HoneyTilt/build/HoneyTilt.gbc?raw=true) · [Release notes](release-notes/v1.1.0.md)
 
 ## What's inside
 
@@ -110,7 +110,7 @@ The hive card shows your points against the hive's total and the next goal. The 
 
 ## Get it running
 
-- **Browser.** The hosted game updates separately. Use the ROM above or the local player below for this version.
+- **Browser.** [Play Honey Tilt](https://the-color-pages.github.io/your-honey-tilt/) with the keyboard or touch controls. Saves stay in this browser.
 - **ModRetro Chromatic or Game Boy Color.** Put `HoneyTilt.gbc` on a homebrew cartridge that supports MBC3 with battery-backed save RAM. A cartridge with a real-time clock turns the daily hive over by itself, and one without still plays every hive. Back up any save on the cartridge first, since writing a ROM can erase it.
 - **Emulator.** Open `HoneyTilt.gbc` as a Game Boy Color game and turn on battery saves. Turn on the emulated cartridge clock if your emulator has one.
 

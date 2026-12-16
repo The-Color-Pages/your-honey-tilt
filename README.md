@@ -2,32 +2,34 @@
 
 **Word pinball for ModRetro Chromatic and Game Boy Color.** Flip the ball into letter bumpers to spell a word, then sink it in the red BANK cup to score it. Each hive has seven letters, and the gold center belongs in every word.
 
-**[Play in your browser](https://gastevens.github.io/your-honey-tilt/)** · [Game Boy Color ROM (.gbc)](HoneyTilt/build/HoneyTilt.gbc?raw=true)
-
-<img src="media/title.png" width="320" alt="The Honey Tilt title screen. A bee with green wings hovers over the words Honey Tilt and a Press Start button."> <img src="media/live-pinball.gif" width="320" alt="Live pinball on the Brass Arcade table, with a spring plunger, independent flippers and seven letter bumpers.">
+**[Download the Game Boy Color ROM](HoneyTilt/build/HoneyTilt.gbc?raw=true)** · [Release notes](release-notes/v1.1.0.md)
 
 ## What's inside
 
 - **Eight hives** of seven letters each, with 928 accepted words between them.
 - **A daily hive** that turns over at midnight on the cartridge clock, with 366 hives of its own.
-- **Live pinball** with a spring plunger, two independent flippers, rubber slings, letter bumpers and a center drain.
+- **Live pinball** with a spring plunger, two scrolling decks, four flippers and a two-ball bonus for pangrams.
 - **A bump and a tilt.** Shove the table to save a ball, but not too often.
 - **A scramble** that moves the six outer letters to new bumpers.
 - **Three ranks** for every hive: Hive Cleared, Gold Hive and Queen Bee. There is no time limit.
-- **Auto-catch** for lining up one letter at a time, and a **black and white** mode. The cartridge remembers both.
+- **Auto-catch** for lining up one letter at a time, and **five display modes**. The cartridge remembers both.
 - **A ledger** for each hive and an automatic save after every bank.
 
 ## First ball
 
-Choose **Brass Arcade** and press A. Hold A to pull the spring back and release to launch. Use D-pad Left for the left flipper and A for the right flipper. Change when you flip to change the shot.
+Press Start, choose a hive with Left or Right, and press A. In **Live Pinball**, hold A to compress the spring and release to launch. The view follows the ball between decks while the scorecard stays at the top. D-pad Left controls both left flippers and A controls both right flippers. A drain keeps your word in progress.
 
-Try **BALL**. Press Right or tap B until B lights up, then hit B with the ball. Light the gold A and hit it. Light L and hit it twice. Once you have four letters, shoot the red BANK cup to submit. The lamp steps clockwise from the gold center around the ring and ends on the cup, where it turns off letter collection. If the ball drains, the next ball gets the same draft.
+The scorecard lists the seven letters and **BANK** in selection order. The `*` beside your draft marks the gold key, which every word must include. The `>` points to your current choice, even when its bumper is offscreen. Press Right or tap B to move forward, or press Down to go back.
+
+A direct bumper hit always works when the matching lamp is lit. A flipper stroke that sends the ball back up also earns a **WILD**. Cross a starred gate to collect the selected letter. The check mark beside a bumper means you already collected that letter on this shot. Choose another letter or press either flipper to light it again.
+
+Try **BALL** in Brass Arcade. Select B before launching and release A when **FULL** points to B. Releasing at **MID** reaches I. After B, collect the key A and then L. Flip to light L again for the second hit. Press Right once from L to select **BANK**. Follow the flashing arrows across the table to the lower left cup, or use a WILD gate showing a cup. Both routes require BANK. If another letter is lit the cup returns the ball without submitting.
 
 | On the table | Game Boy | Keyboard |
 | --- | --- | --- |
 | Pull and release the plunger | Hold and release A | Hold and release Z or J |
-| Left flipper | D-pad Left | Left arrow or A |
-| Right flipper | A | Z or J |
+| Both left flippers | D-pad Left | Left arrow or A |
+| Both right flippers | A | Z or J |
 | Light the next lamp | Right or tap B | Right arrow, or tap X or K |
 | Light the previous lamp | Down | Down arrow |
 | Bump the table | Up | Up arrow |
@@ -43,9 +45,37 @@ Either thumb can move the lamp, so you can hold a ball on one flipper and choose
 
 **Prefer auto-catch?** Choose it with Up or Down on the hive selection screen, or switch in the pause menu. A returning ball settles on a flipper. Use Left or Right to aim, Up for the required letter, Down for BANK and A to shoot. A bank shot in the gold timing zone adds two points, and a rim-out leaves the word on the table. Auto-catch keeps its own buttons: B erases, a tap of Select opens the ledger, and a hold of Select nudges and shuffles.
 
-**Black and white.** Choose Full Color in the pause menu to switch the whole game to greys, and choose it again to switch back.
+## Two decks and three gates
 
-On a phone, the browser player shows touch buttons under the screen.
+The shooter lane sends each ball up to three letter bumpers and a pair of flippers. The lower deck has four bumpers, including the gold key, and a second pair of flippers. Shoot back up from below to reach the top three letters again. For a cross-table shot, let the ball roll toward the tip of a flipper before you flip.
+
+Look for the three gates under the upper middle bumper, beside the upper left flipper and above the lower right bumper. Each gate lights one pip next to the hive number. Cross all three to show **+2**. The next successful word takes the bonus and resets the lights. A drain or rejected bank keeps them.
+
+**Center post.** Lighting all three gates also raises a post between the lower flippers. The first ball to hit it bounces back and uses up the post. The points stay lit even after a save.
+
+**Spring save.** On the first ordinary drain of each word, watch the spring compress below the flippers. Tap A at **SPRING! TAP A NOW!** to jump straight back in. Release A before tapping. A miss gives you another serve with your draft intact. A tilt clears the draft and skips the spring.
+
+## Pangram multiball
+
+Bank a new word containing all seven letters in Live Pinball. The word and its points save immediately. Two balls launch together and the clock starts after **PANGRAM!**. Both pairs of flippers still use Left and A. Watch the lower ball. An arrow along the top edge marks the other one when it goes out of view.
+
+Both balls collect nectar only. Each of the three gates adds one point once. A check replaces each collected drop. The round ends after 12 seconds, when both balls drain or as soon as you collect all three. The bonus saves then. A fresh ball waits in the shooter lane. Start pauses the clock. You can check the ledger and guide or change the display while paused. Choose another hive or change play modes after the bonus.
+
+**Example.** PINBALLS in Brass Arcade scores eight letters plus seven for the pangram. Complete the gates before banking to make 17, then collect all three drops during multiball to finish with 20.
+
+## Display modes
+
+During regular play, press **Start**, then **Up twice** to highlight the current display mode. Press **Left** or **Right** to change it and see the new colors immediately. **A** also moves forward. Press **B** to resume. The cartridge saves the setting for the whole game, including the title screen.
+
+| Mode | What to look for |
+| --- | --- |
+| Full Color | The original mint, gold and coral table |
+| Grayscale | Gray tones with bright flippers and a darker center letter |
+| Deuteranopia | Blue bumpers and an amber center letter |
+| Protanopia | Teal bumpers and a bright yellow center letter |
+| Tritanopia | Turquoise bumpers and a rose center letter |
+
+Earlier **Black + White** saves open in **Grayscale**. In every mode, arrows point at the lit target and the HUD names the required center letter beside **KEY** in Auto-catch and beside `*` in Live.
 
 ## Daily hive
 
@@ -64,7 +94,9 @@ The daily hive keeps its own words, score and ranks for one day at a time. Start
 | Four letters | 1 |
 | Five letters or more | 1 per letter |
 | Pangram, all seven letters | +7 |
-| Auto-catch bank shot in the gold zone | +2 |
+| Three different nectar gates before banking in Live | +2 |
+| Each distinct gate in pangram multiball | +1, up to +3 |
+| Auto-catch bank shot near the center of the meter | +2 |
 
 Each word scores once per hive. A word only counts once it's banked.
 
@@ -78,7 +110,7 @@ The hive card shows your points against the hive's total and the next goal. The 
 
 ## Get it running
 
-- **Browser.** [Play here](https://gastevens.github.io/your-honey-tilt/). Nothing to install. Saves stay in that browser.
+- **Browser.** The hosted game updates separately. Use the ROM above or the local player below for this version.
 - **ModRetro Chromatic or Game Boy Color.** Put `HoneyTilt.gbc` on a homebrew cartridge that supports MBC3 with battery-backed save RAM. A cartridge with a real-time clock turns the daily hive over by itself, and one without still plays every hive. Back up any save on the cartridge first, since writing a ROM can erase it.
 - **Emulator.** Open `HoneyTilt.gbc` as a Game Boy Color game and turn on battery saves. Turn on the emulated cartridge clock if your emulator has one.
 
@@ -88,4 +120,4 @@ To run the browser player locally, serve the repository root with any static HTT
 
 The original software uses PolyForm Noncommercial 1.0.0. The original game artwork, puzzles, text, screenshots and documentation use CC BY-NC 4.0. The word banks are a modified selection from SCOWL. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Honey Tilt is one of the games in [The Color Pages](https://gastevens.github.io/the-color-pages/).
+Honey Tilt is one of the games in [The Color Pages](https://the-color-pages.github.io/the-color-pages/).

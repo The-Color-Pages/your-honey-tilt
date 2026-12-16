@@ -118,6 +118,8 @@ To run the browser player locally, serve the repository root with any static HTT
 
 ## License and credits
 
-The original software uses PolyForm Noncommercial 1.0.0. The original game artwork, puzzles, text, screenshots and documentation use CC BY-NC 4.0. The word banks are a modified selection from SCOWL. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Gregory Stevens created Honey Tilt. The [MIT License](LICENSE) covers all original work in Honey Tilt, including the source and compiled code, tools, artwork, puzzles, text, screenshots and documentation.
+
+The SCOWL word lists and other [third-party components](THIRD_PARTY_NOTICES.md) retain their own licenses.
 
 Honey Tilt is one of the games in [The Color Pages](https://the-color-pages.github.io/the-color-pages/).
